@@ -12,6 +12,12 @@
       "source_name": "active_permits",
       "archive_sha256": "63dfd7adfdd59a5db198559036dae178c2c3ee04f083d17aab371cdd34951a57",
       "reason": "CKAN Active Permits DataStore was unavailable; file fallback produced an incomplete snapshot (60,000 rows versus 178,829 previously)."
+    },
+    {
+      "snapshot_id": "ab8d15014d5e4c19b70892c5a09e524e",
+      "source_name": "active_permits",
+      "archive_sha256": "9da0c372ca0c99ddf3679e9636bab88223d66a7d9d19ab22b32ac3f6490e2e11",
+      "reason": "CKAN returned an 80,000-row Active Permits DataStore population during extraction, while a subsequent live CKAN query returned 178,655 rows; the captured source observation was incomplete."
     }
   ]
 }
