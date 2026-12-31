@@ -1537,6 +1537,24 @@
       "sequence": 97,
       "snapshot_id": "afb8710219664440a7fdde7775cfe2c1",
       "source_commit": "72456b68cdc24051a8751a79c93bece33b16ded9"
+    },
+    {
+      "archive_sha256": "238283bb3deaaf09960cb5e7d54d164ddf30ae5735fd92f045a78e4db0046236",
+      "archive_size_bytes": 63575754,
+      "asset_name": "toronto-raw-snapshot-v2-bundle-c7ab698aa7324209af3d07a5cc0ab688.zip",
+      "extracted_at_utc": "2026-12-31T10:48:46.909399Z",
+      "format_version": 2,
+      "release_tag": "toronto-raw-snapshot-v2-archive-2026-12",
+      "replay_contract": {
+        "contract_id": "toronto-housing-snapshot-replay",
+        "contract_version": 1,
+        "sha256": "79c07d22ba17c0e581cd264ea822892188bb8cf0a1d9c600a3b16da63d0b929b"
+      },
+      "run_attempt": 1,
+      "run_id": "52950860348",
+      "sequence": 98,
+      "snapshot_id": "c7ab698aa7324209af3d07a5cc0ab688",
+      "source_commit": "d0c6978e4e9c3950248d56f79ff2cc68ebeefc8d"
     }
   ],
   "inventory_version": 1,
