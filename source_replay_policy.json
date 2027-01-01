@@ -24,6 +24,12 @@
       "source_name": "cleared_permits",
       "archive_sha256": "3c747c98fd7616374cc685c6e9a50c1f44f58a7f1191df62ceb56d9e1c8417b9",
       "reason": "CKAN returned a 100,000-row Cleared Permits DataStore population during extraction, while a subsequent live CKAN query returned 475,579 rows; the captured source observation was incomplete."
+    },
+    {
+      "snapshot_id": "0418a82b929640eca032b4463a9c9ab7",
+      "source_name": "cleared_permits",
+      "archive_sha256": "818dd70fcc04f1f0d2a1008f3e855bbf4c71f38e30dd91f2887685002b78d52a",
+      "reason": "CKAN Cleared Permits DataStore returned 180,000 rows during extraction, while a subsequent live CKAN query returned 475,862 rows; the captured source observation was incomplete."
     }
   ]
 }
