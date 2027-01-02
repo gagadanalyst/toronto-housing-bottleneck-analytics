@@ -30,6 +30,12 @@
       "source_name": "cleared_permits",
       "archive_sha256": "818dd70fcc04f1f0d2a1008f3e855bbf4c71f38e30dd91f2887685002b78d52a",
       "reason": "CKAN Cleared Permits DataStore returned 180,000 rows during extraction, while a subsequent live CKAN query returned 475,862 rows; the captured source observation was incomplete."
+    },
+    {
+      "snapshot_id": "ab511db907604ec0be07c978270b2dbf",
+      "source_name": "active_permits",
+      "archive_sha256": "780fe98f5c3850cf2817123c53bdc0e0dffa7389972e22837844949ea3c87b64",
+      "reason": "CKAN Active Permits DataStore was not active during extraction, causing an incomplete file fallback containing only 20,000 rows instead of approximately 178,689 available records."
     }
   ]
 }
